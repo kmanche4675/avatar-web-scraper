@@ -1,0 +1,1 @@
+This script scrapes the summary paragraph from Aang’s wiki page on Avatar Wiki. It’s part of a larger project to explore character lore from Avatar: The Last Airbender using Python and web scraping. Future versions will include multi-character scraping, data visualization, and trivia generation.
